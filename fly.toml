@@ -1,0 +1,42 @@
+# Fly.io deployment of the Readest web app (see DEPLOY.md).
+# Backend: Supabase Cloud (Postgres + Auth + PostgREST); storage: Tigris (S3).
+# Secrets are set with `fly secrets`, never in this file.
+app = "ebook-shelf"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+  build-target = "production-stage"
+
+[build.args]
+  NEXT_PUBLIC_APP_PLATFORM = "web"
+
+[env]
+  NODE_ENV = "production"
+  PORT = "3000"
+  HOSTNAME = "0.0.0.0"
+  SELF_HOSTED = "true"
+  OBJECT_STORAGE_TYPE = "s3"
+  S3_REGION = "auto"
+  S3_ENDPOINT = "https://fly.storage.tigris.dev"
+  S3_PUBLIC_ENDPOINT = "https://fly.storage.tigris.dev"
+  STORAGE_FIXED_QUOTA = "1073741824"
+  TRANSLATION_FIXED_QUOTA = "50000"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/"
+    interval = "30s"
+    timeout = "10s"
+    grace_period = "30s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"

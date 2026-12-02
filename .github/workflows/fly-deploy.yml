@@ -1,0 +1,36 @@
+name: Deploy to Fly.io
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      # Temporary: lets the first deploy run from this branch. Remove once the
+      # deploy files are on main.
+      - deploy/fly
+
+concurrency:
+  group: fly-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+
+      - uses: superfly/flyctl-actions/setup-flyctl@fc53c09e1bc3be6f54706524e3b82c4f462f77be # 1.5
+
+      # The webpack build needs ~8 GB of heap, so build on the runner (16 GB)
+      # rather than on Fly's remote builder, then push to registry.fly.io.
+      - name: Deploy
+        # --ha=false keeps a single machine; Fly otherwise starts two on the
+        # first deploy.
+        run: flyctl deploy --local-only --ha=false
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
