@@ -14,7 +14,43 @@ permissions:
   contents: read
 
 jobs:
+  # The deploy waits for this job: if format, lint or the web unit tests fail,
+  # nothing is built or pushed to Fly. Steps mirror build_web_app / test_web_app
+  # in pull-request.yml. Rust, Nix and browser/e2e checks stay in their own
+  # workflows; they aren't part of what runs on Fly.
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+
+      - name: setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: setup node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: install dependencies
+        working-directory: apps/readest-app
+        run: pnpm install --frozen-lockfile --prefer-offline && pnpm setup-vendors
+
+      - name: format check
+        run: pnpm format:check
+
+      - name: lint
+        working-directory: apps/readest-app
+        run: pnpm lint
+
+      - name: web unit tests
+        working-directory: apps/readest-app
+        run: pnpm test:pr:web:unit
+
   deploy:
+    needs: test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

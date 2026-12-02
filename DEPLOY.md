@@ -42,7 +42,9 @@ No application code was changed.
 Every push to `main` on the fork `jojo0410/ereader` runs
 `.github/workflows/fly-deploy.yml`. You can also run it by hand from the Actions
 tab, or with `gh workflow run fly-deploy.yml --repo jojo0410/ereader`. The build runs on
-GitHub's x86 runners. One-time setup:
+GitHub's x86 runners. The workflow has two jobs: `test` (format check, lint,
+web unit tests) and `deploy`, which runs only if `test` passes. A failing test
+stops the deploy and leaves the running app as it was. One-time setup:
 
 ```sh
 fly tokens create deploy --app ebook-shelf                  # copy the token it prints
