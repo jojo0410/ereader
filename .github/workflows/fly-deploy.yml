@@ -5,9 +5,6 @@ on:
   push:
     branches:
       - main
-      # Temporary: lets the first deploy run from this branch. Remove once the
-      # deploy files are on main.
-      - deploy/fly
 
 concurrency:
   group: fly-deploy

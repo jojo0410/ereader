@@ -39,9 +39,9 @@ No application code was changed.
 
 ### From GitHub (automatic)
 
-Every push to `main` (and, for now, `deploy/fly`) on the fork
-`jojo0410/ereader` runs `.github/workflows/fly-deploy.yml`. You can also run it
-by hand from the Actions tab once the workflow is on `main`. The build runs on
+Every push to `main` on the fork `jojo0410/ereader` runs
+`.github/workflows/fly-deploy.yml`. You can also run it by hand from the Actions
+tab, or with `gh workflow run fly-deploy.yml --repo jojo0410/ereader`. The build runs on
 GitHub's x86 runners. One-time setup:
 
 ```sh
@@ -87,10 +87,22 @@ fly secrets set --app ebook-shelf NAME=value   # restarts the machine
 ## Check the deploy
 
 ```sh
-curl -sI https://ebook-shelf.fly.dev/ | head -1
-fly status --app ebook-shelf
+curl -sI https://ebook-shelf.fly.dev/ | head -1     # expect HTTP/2 200
+fly status --app ebook-shelf                        # expect 1 machine, checks passing
 fly logs --app ebook-shelf
 ```
+
+To confirm the app can reach the database, sign in on the site and add a book,
+or call the sync API with a signed-in user's access token:
+
+```sh
+curl -s -H "Authorization: Bearer <access token>" "https://ebook-shelf.fly.dev/api/sync?since=0"
+# expect HTTP 200 with {"books":[...],"configs":[],"notes":[]...}; without a token, HTTP 403
+```
+
+The first deploy (2026-12-02, GitHub Actions run 46940705262) passed both
+checks. Migrations applied: 38 entries in `readest_meta.migrations` (the base
+schema plus 001–036, where 025 has two files).
 
 ## Tear down
 
