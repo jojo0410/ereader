@@ -932,7 +932,6 @@
   "{{count}} book(s) synced_one": "{{count}} पुस्तक सिंक की गई",
   "{{count}} book(s) synced_other": "{{count}} पुस्तकें सिंक की गईं",
   "Unable to start RSVP": "RSVP शुरू करने में असमर्थ",
-  "RSVP not supported for PDF": "PDF के लिए RSVP समर्थित नहीं है",
   "Select Chapter": "अध्याय चुनें",
   "Context": "संदर्भ",
   "Ready": "तैयार",
@@ -3098,11 +3097,18 @@
   "Download Selected Books": "चयनित पुस्तकें डाउनलोड करें",
   "Downloads Processed": "संसाधित डाउनलोड",
   "Failed to download:": "डाउनलोड विफल हुआ:",
-  "Download Selected": "चयनित डाउनलोड करें",
   "Back {{count}} Seconds_one": "{{count}} सेकंड पीछे",
   "Back {{count}} Seconds_other": "{{count}} सेकंड पीछे",
   "Forward {{count}} Seconds_one": "{{count}} सेकंड आगे",
   "Forward {{count}} Seconds_other": "{{count}} सेकंड आगे",
   "Skip Interval (Seconds)": "स्किप अंतराल (सेकंड)",
-  "Leave blank to skip by paragraph.": "पैराग्राफ के अनुसार स्किप करने के लिए खाली छोड़ें।"
+  "Leave blank to skip by paragraph.": "पैराग्राफ के अनुसार स्किप करने के लिए खाली छोड़ें।",
+  "Exit In-Page": "पेज मोड से बाहर निकलें",
+  "In-Page": "पेज में",
+  "This PDF has no text to read": "इस PDF में पढ़ने के लिए कोई टेक्स्ट नहीं है",
+  "No X-Ray match found.": "X-Ray में कोई मिलान नहीं मिला।",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray पूरी किताब पढ़ता है, स्पॉइलर सहित।",
+  "Spoiler-Free": "स्पॉइलर-मुक्त",
+  "Separator": "विभाजक",
+  "Book Language": "पुस्तक की भाषा"
 }

@@ -932,7 +932,6 @@
   "{{count}} book(s) synced_one": "{{count}} පොතක් සමමුහුර්ත කරන ලදී",
   "{{count}} book(s) synced_other": "{{count}} පොත් සමමුහුර්ත කරන ලදී",
   "Unable to start RSVP": "RSVP ආරම්භ කිරීමට නොහැක",
-  "RSVP not supported for PDF": "PDF සඳහා RSVP සහාය නොදක්වයි",
   "Select Chapter": "පරිච්ඡේදය තෝරන්න",
   "Context": "සන්දර්භය",
   "Ready": "සූදානම්",
@@ -3098,11 +3097,18 @@
   "Download Selected Books": "තෝරාගත් පොත් බාගන්න",
   "Downloads Processed": "සැකසූ බාගැනීම්",
   "Failed to download:": "බාගත කිරීම අසාර්ථකයි:",
-  "Download Selected": "තෝරාගත් ඒවා බාගන්න",
   "Back {{count}} Seconds_one": "තත්පර {{count}} ක් පසුපසට",
   "Back {{count}} Seconds_other": "තත්පර {{count}} ක් පසුපසට",
   "Forward {{count}} Seconds_one": "තත්පර {{count}} ක් ඉදිරියට",
   "Forward {{count}} Seconds_other": "තත්පර {{count}} ක් ඉදිරියට",
   "Skip Interval (Seconds)": "මඟහැරීමේ පරතරය (තත්පර)",
-  "Leave blank to skip by paragraph.": "ඡේද අනුව මඟහැරීමට හිස්ව තබන්න."
+  "Leave blank to skip by paragraph.": "ඡේද අනුව මඟහැරීමට හිස්ව තබන්න.",
+  "Exit In-Page": "පිටුව තුළ ප්‍රකාරයෙන් ඉවත් වන්න",
+  "In-Page": "පිටුව තුළ",
+  "This PDF has no text to read": "මෙම PDF හි කියවීමට පෙළක් නැත",
+  "No X-Ray match found.": "X-Ray ගැලපීමක් හමු නොවීය.",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray මුළු පොතම කියවයි, ස්පොයිලර් ද ඇතුළුව.",
+  "Spoiler-Free": "ස්පොයිලර් රහිත",
+  "Separator": "වෙන්කරණය",
+  "Book Language": "පොතේ භාෂාව"
 }

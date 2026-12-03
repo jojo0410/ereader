@@ -920,7 +920,6 @@
   "Embedding Model": "Mô hình nhúng",
   "{{count}} book(s) synced_other": "Đã đồng bộ {{count}} cuốn sách",
   "Unable to start RSVP": "Không thể bắt đầu RSVP",
-  "RSVP not supported for PDF": "RSVP không được hỗ trợ cho PDF",
   "Select Chapter": "Chọn chương",
   "Context": "Ngữ cảnh",
   "Ready": "Sẵn sàng",
@@ -3019,9 +3018,16 @@
   "Download Selected Books": "Tải xuống sách đã chọn",
   "Downloads Processed": "Lượt tải xuống đã xử lý",
   "Failed to download:": "Tải xuống thất bại:",
-  "Download Selected": "Tải xuống mục đã chọn",
   "Back {{count}} Seconds_other": "Lùi {{count}} Giây",
   "Forward {{count}} Seconds_other": "Tiến {{count}} Giây",
   "Skip Interval (Seconds)": "Khoảng bỏ qua (giây)",
-  "Leave blank to skip by paragraph.": "Để trống để bỏ qua theo đoạn."
+  "Leave blank to skip by paragraph.": "Để trống để bỏ qua theo đoạn.",
+  "Exit In-Page": "Thoát chế độ trong trang",
+  "In-Page": "Trong trang",
+  "This PDF has no text to read": "PDF này không có văn bản để đọc",
+  "No X-Ray match found.": "Không tìm thấy thông tin X-Ray phù hợp.",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray đọc toàn bộ cuốn sách, kể cả phần tiết lộ nội dung.",
+  "Spoiler-Free": "Không tiết lộ nội dung",
+  "Separator": "Dấu phân cách",
+  "Book Language": "Ngôn ngữ của sách"
 }

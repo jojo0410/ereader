@@ -932,7 +932,6 @@
   "{{count}} book(s) synced_one": "{{count}} புத்தகம் ஒத்திசைக்கப்பட்டது",
   "{{count}} book(s) synced_other": "{{count}} புத்தகங்கள் ஒத்திசைக்கப்பட்டன",
   "Unable to start RSVP": "RSVP-ஐத் தொடங்க முடியவில்லை",
-  "RSVP not supported for PDF": "PDF-க்கு RSVP ஆதரவு இல்லை",
   "Select Chapter": "அத்தியாயத்தைத் தேர்ந்தெடு",
   "Context": "சூழல்",
   "Ready": "தயார்",
@@ -3098,11 +3097,18 @@
   "Download Selected Books": "தேர்ந்தெடுத்த புத்தகங்களைப் பதிவிறக்கவும்",
   "Downloads Processed": "செயலாக்கப்பட்ட பதிவிறக்கங்கள்",
   "Failed to download:": "பதிவிறக்கம் தோல்வியடைந்தது:",
-  "Download Selected": "தேர்ந்தெடுத்தவற்றைப் பதிவிறக்கவும்",
   "Back {{count}} Seconds_one": "{{count}} வினாடி பின்னோக்கி",
   "Back {{count}} Seconds_other": "{{count}} வினாடிகள் பின்னோக்கி",
   "Forward {{count}} Seconds_one": "{{count}} வினாடி முன்னோக்கி",
   "Forward {{count}} Seconds_other": "{{count}} வினாடிகள் முன்னோக்கி",
   "Skip Interval (Seconds)": "தவிர்க்கும் இடைவெளி (வினாடிகள்)",
-  "Leave blank to skip by paragraph.": "பத்தி வாரியாகத் தவிர்க்க காலியாக விடவும்."
+  "Leave blank to skip by paragraph.": "பத்தி வாரியாகத் தவிர்க்க காலியாக விடவும்.",
+  "Exit In-Page": "பக்கப் பயன்முறையிலிருந்து வெளியேறு",
+  "In-Page": "பக்கத்தில்",
+  "This PDF has no text to read": "இந்த PDF-இல் படிக்க உரை இல்லை",
+  "No X-Ray match found.": "X-Ray பொருத்தம் எதுவும் கிடைக்கவில்லை.",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray முழு புத்தகத்தையும் படிக்கிறது, ஸ்பாய்லர்கள் உட்பட.",
+  "Spoiler-Free": "ஸ்பாய்லர் இல்லாமல்",
+  "Separator": "பிரிப்பான்",
+  "Book Language": "புத்தக மொழி"
 }
