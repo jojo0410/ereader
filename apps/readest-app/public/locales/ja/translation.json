@@ -920,7 +920,6 @@
   "Embedding Model": "埋め込みモデル",
   "{{count}} book(s) synced_other": "{{count}} 冊の本が同期されました",
   "Unable to start RSVP": "RSVPを起動できません",
-  "RSVP not supported for PDF": "PDFはRSVPに対応していません",
   "Select Chapter": "章を選択",
   "Context": "コンテキスト",
   "Ready": "準備完了",
@@ -3019,9 +3018,16 @@
   "Download Selected Books": "選択した書籍をダウンロード",
   "Downloads Processed": "処理済みのダウンロード",
   "Failed to download:": "ダウンロード失敗:",
-  "Download Selected": "選択した項目をダウンロード",
   "Back {{count}} Seconds_other": "{{count}}秒戻る",
   "Forward {{count}} Seconds_other": "{{count}}秒進む",
   "Skip Interval (Seconds)": "スキップ間隔（秒）",
-  "Leave blank to skip by paragraph.": "空欄にすると段落単位でスキップします。"
+  "Leave blank to skip by paragraph.": "空欄にすると段落単位でスキップします。",
+  "Exit In-Page": "ページ内表示を終了",
+  "In-Page": "ページ内",
+  "This PDF has no text to read": "このPDFには読めるテキストがありません",
+  "No X-Ray match found.": "該当するX-Ray情報がありません。",
+  "X-Ray reads the whole book, spoilers included.": "X-Rayは本全体を読み込みます（ネタバレを含みます）。",
+  "Spoiler-Free": "ネタバレなし",
+  "Separator": "区切り線",
+  "Book Language": "本の言語"
 }

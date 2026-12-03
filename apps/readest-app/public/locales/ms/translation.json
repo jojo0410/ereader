@@ -920,7 +920,6 @@
   "Embedding Model": "Model Benaman",
   "{{count}} book(s) synced_other": "{{count}} buku telah disegerakkan",
   "Unable to start RSVP": "Tidak dapat memulakan RSVP",
-  "RSVP not supported for PDF": "RSVP tidak disokong untuk PDF",
   "Select Chapter": "Pilih Bab",
   "Context": "Konteks",
   "Ready": "Sedia",
@@ -3019,9 +3018,16 @@
   "Download Selected Books": "Muat turun buku yang dipilih",
   "Downloads Processed": "Muat turun diproses",
   "Failed to download:": "Gagal memuat turun:",
-  "Download Selected": "Muat turun yang dipilih",
   "Back {{count}} Seconds_other": "Undur {{count}} Saat",
   "Forward {{count}} Seconds_other": "Maju {{count}} Saat",
   "Skip Interval (Seconds)": "Selang Langkau (Saat)",
-  "Leave blank to skip by paragraph.": "Biarkan kosong untuk melangkau mengikut perenggan."
+  "Leave blank to skip by paragraph.": "Biarkan kosong untuk melangkau mengikut perenggan.",
+  "Exit In-Page": "Keluar Mod Dalam Halaman",
+  "In-Page": "Dalam Halaman",
+  "This PDF has no text to read": "PDF ini tiada teks untuk dibaca",
+  "No X-Ray match found.": "Tiada padanan X-Ray ditemui.",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray membaca seluruh buku, termasuk spoiler.",
+  "Spoiler-Free": "Bebas spoiler",
+  "Separator": "Pemisah",
+  "Book Language": "Bahasa buku"
 }

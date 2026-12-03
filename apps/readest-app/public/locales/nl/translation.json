@@ -932,7 +932,6 @@
   "{{count}} book(s) synced_one": "{{count}} boek gesynchroniseerd",
   "{{count}} book(s) synced_other": "{{count}} boeken gesynchroniseerd",
   "Unable to start RSVP": "Kan RSVP niet starten",
-  "RSVP not supported for PDF": "RSVP niet ondersteund voor PDF",
   "Select Chapter": "Hoofdstuk selecteren",
   "Context": "Context",
   "Ready": "Klaar",
@@ -3098,11 +3097,18 @@
   "Download Selected Books": "Geselecteerde boeken downloaden",
   "Downloads Processed": "Verwerkte downloads",
   "Failed to download:": "Download mislukt:",
-  "Download Selected": "Selectie downloaden",
   "Back {{count}} Seconds_one": "{{count}} seconde terug",
   "Back {{count}} Seconds_other": "{{count}} seconden terug",
   "Forward {{count}} Seconds_one": "{{count}} seconde vooruit",
   "Forward {{count}} Seconds_other": "{{count}} seconden vooruit",
   "Skip Interval (Seconds)": "Spronginterval (seconden)",
-  "Leave blank to skip by paragraph.": "Laat leeg om per alinea te springen."
+  "Leave blank to skip by paragraph.": "Laat leeg om per alinea te springen.",
+  "Exit In-Page": "Modus in de pagina verlaten",
+  "In-Page": "In de pagina",
+  "This PDF has no text to read": "Deze pdf bevat geen tekst om te lezen",
+  "No X-Ray match found.": "Geen overeenkomst in X-Ray gevonden.",
+  "X-Ray reads the whole book, spoilers included.": "X-Ray leest het hele boek, spoilers inbegrepen.",
+  "Spoiler-Free": "Spoilervrij",
+  "Separator": "Scheidingslijn",
+  "Book Language": "Taal van het boek"
 }
