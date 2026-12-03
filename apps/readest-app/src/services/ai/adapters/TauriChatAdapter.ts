@@ -19,6 +19,8 @@ export interface TauriAdapterOptions {
   bookTitle: string;
   authorName: string;
   currentPage: number;
+  /** Exact text of what's currently rendered on screen (`BookProgress.range.toString()`). */
+  visibleText?: string;
   backend: RetrievalBackend;
   /** Per-adapter-instance source store; the same one the UI subscribes to. */
   sourceStore: ReedySourceStore;
@@ -69,6 +71,7 @@ export function createTauriAdapter(getOptions: () => TauriAdapterOptions): ChatM
         bookTitle,
         authorName,
         currentPage,
+        visibleText,
         backend,
         sourceStore,
         onTurnStart,
@@ -150,7 +153,13 @@ export function createTauriAdapter(getOptions: () => TauriAdapterOptions): ChatM
             }
           }
 
-          const systemPrompt = buildSystemPrompt(bookTitle, authorName, chunks, currentPage);
+          const systemPrompt = buildSystemPrompt(
+            bookTitle,
+            authorName,
+            chunks,
+            currentPage,
+            visibleText,
+          );
 
           if (useApiRoute) {
             for await (const chunk of streamViaApiRoute(
