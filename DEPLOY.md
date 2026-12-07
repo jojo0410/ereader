@@ -106,6 +106,39 @@ The first deploy (2026-12-02, GitHub Actions run 46940705262) passed both
 checks. Migrations applied: 38 entries in `readest_meta.migrations` (the base
 schema plus 001–036, where 025 has two files).
 
+## Disabled GitHub Actions workflows
+
+The fork inherited upstream workflows that need secrets or accounts it doesn't
+have. Disabling a workflow is a setting on GitHub, not a change to the file, so
+it isn't recorded in git and doesn't cause conflicts when merging upstream.
+
+Disabled on 2026-12-05:
+
+| Workflow | Why it's off |
+|---|---|
+| `nightly.yml` | Builds signed desktop and Android apps and uploads them to Cloudflare R2. Needs signing and R2 secrets the fork doesn't have; it failed on all 3 scheduled runs before it was disabled |
+| `android-e2e.yml` | Nightly Android emulator tests of an app this fork doesn't ship |
+| `nix-build.yml` | Builds the Linux desktop package with Nix on every push to `main` |
+| `nix-deps-check.yml` | Checks the Nix dependency hashes on PRs that change `pnpm-lock.yaml`. It can fail on dependency changes made for this fork, because the Nix hash must be updated by hand |
+
+Still active: `fly-deploy.yml` (the deploy), `pull-request.yml` (PR checks),
+`codeql.yml`, `pr-gate.yml`, `scorecard.yml`.
+
+Four more upstream workflows (`release.yml`, `try-appimage.yml`,
+`upload-to-r2.yml`, `nix-update-inputs.yml`) don't appear in GitHub's workflow
+list and have never run on the fork. The first three run only on a published
+release or a manual click; `nix-update-inputs.yml` runs weekly. If one shows up
+in the Actions tab, disable it.
+
+After merging upstream changes, check the Actions tab: a renamed or newly added
+workflow file starts out enabled.
+
+```sh
+gh workflow list --repo jojo0410/ereader --all          # states of all workflows
+gh workflow disable nightly.yml --repo jojo0410/ereader # turn one off
+gh workflow enable nightly.yml --repo jojo0410/ereader  # turn it back on
+```
+
 ## Tear down
 
 Deleting these is permanent: all uploaded books and all user data are lost.
